@@ -1,0 +1,77 @@
+{
+  "superheroes": {
+    "Superman": {
+      "realName": "Clark Kent",
+      "powers": [
+        "Flight",
+        "Super Strength",
+        "X-Ray Vision",
+        "Heat Vision"
+      ],
+      "weaknesses": [
+        "Kryptonite",
+        "Magic"
+      ],
+      "affiliation": "Justice League",
+      "origin": "Krypton"
+    },
+    "Batman": {
+      "realName": "Bruce Wayne",
+      "powers": [
+        "Genius-level intellect",
+        "Martial arts expert",
+        "Expert detective",
+        "High-tech gadgets"
+      ],
+      "weaknesses": [
+        "No superhuman powers"
+      ],
+      "affiliation": "Justice League",
+      "origin": "Gotham City"
+    },
+    "Wonder Woman": {
+      "realName": "Diana Prince",
+      "powers": [
+        "Superhuman strength",
+        "Flight",
+        "Combat skills",
+        "Lasso of Truth"
+      ],
+      "weaknesses": [
+        "Bound by her own Lasso of Truth"
+      ],
+      "affiliation": "Justice League",
+      "origin": "Themyscira"
+    },
+    "Spider-Man": {
+      "realName": "Peter Parker",
+      "powers": [
+        "Wall-crawling",
+        "Superhuman agility",
+        "Spider-sense",
+        "Web-shooting"
+      ],
+      "weaknesses": [
+        "Personal guilt",
+        "Vulnerable to strong impact"
+      ],
+      "affiliation": "Avengers",
+      "origin": "New York City"
+    },
+    "Iron Man": {
+      "realName": "Tony Stark",
+      "powers": [
+        "Genius inventor",
+        "Powered armor suit",
+        "Flight",
+        "Advanced weaponry"
+      ],
+      "weaknesses": [
+        "Dependence on technology",
+        "Heart condition"
+      ],
+      "affiliation": "Avengers",
+      "origin": "New York City"
+    }
+  }
+}
